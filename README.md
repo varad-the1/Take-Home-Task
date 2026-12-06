@@ -11,6 +11,9 @@ an always block is defined to perform 2 flipflop synchronization, to avoid metas
 
 The finite state machine consists of 4 states: IDLE, START, DATA, STOP
 
+<img width="4096" height="3072" alt="uart_rx fsm" src="https://github.com/user-attachments/assets/ab7a1632-432b-4727-8fc2-7a23a04074ad" />
+
+
 Functioning: 
 
 1) IDLE: initialize bit counter and bit index to zero; if rx_sync is low, go to START, else stay in IDLE
@@ -34,6 +37,9 @@ output: 8 bit payload_byte, payload_valid, frame_ok, frame_err
 The code starts with defining a counter, state, length, checksum register
 
 Finite state machine consists of 4 states: WAIT_SYNC, LEN, PAYLOAD, CHK
+
+<img width="4096" height="3072" alt="frame_checker fsm" src="https://github.com/user-attachments/assets/0c8e4ff4-a3e1-42d7-9d34-2af657bab5d0" />
+
 
 Functioning: 
 
